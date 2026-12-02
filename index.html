@@ -210,6 +210,106 @@
       color: #364b42;
     }
 
+    /* Galeri Jamaah Slide (7 Foto) */
+    .gallery-wrapper {
+      position: relative;
+    }
+
+    .gallery-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding-bottom: 12px;
+    }
+
+    .gallery-slide {
+      flex: 0 0 280px;
+      scroll-snap-align: start;
+      background: #ffffff;
+      border: 1px solid #bce3cb;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(13, 79, 40, 0.05);
+    }
+
+    .gallery-slide img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 12px;
+      font-size: 0.9rem;
+      color: #2f453c;
+    }
+
+    .gallery-caption strong {
+      display: block;
+      color: var(--hijau-tua);
+      margin-bottom: 2px;
+    }
+
+    .slide-controls {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .slide-btn {
+      background: var(--hijau-tua);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .slide-btn:hover {
+      background: var(--hijau-utama);
+    }
+
+    /* Sertifikat Resmi */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .cert-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f4fbf7 100%);
+      border: 1px solid #bce3cb;
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .cert-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #d5efe0;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .cert-card h3 {
+      color: var(--hijau-tua);
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .cert-card p {
+      font-size: 0.88rem;
+      color: #394e45;
+    }
+
     /* Kontak & Sosmed */
     .kontak-grid {
       display: grid;
@@ -253,7 +353,6 @@
     <!-- Hero -->
     <header class="hero">
       <div class="logo-box">
-        <!-- Ganti src dengan nama file logo di repo kamu, misal: logo.png -->
         <img src="Desain tanpa judul.png" alt="Logo An Namiroh Travelindo Panggungrejo Pasuruan" onerror="this.style.display='none'" />
       </div>
       <div class="badge-akreditasi">Biro Travel Akreditasi A • PPIU No. 949/2019 • PIHK No. 151/2021</div>
@@ -439,6 +538,103 @@
       <p class="subjudul" style="margin-top: 10px; font-size: 0.88rem;">Rincian lengkap paket Rp 23 jt – Rp 45 jt beserta asuransi dan total bayar pertama dapat ditanyakan langsung ke admin.</p>
     </section>
 
+    <!-- Bagian Terpisah 1: Galeri Jamaah di Makkah (7 Slide) -->
+    <section class="section">
+      <h2>Galeri Jamaah di Makkah (7 Slide)</h2>
+      <p class="meta">Geser ke samping atau klik tombol slide untuk melihat dokumentasi jamaah An Namiroh di Makkah.</p>
+
+      <div class="gallery-wrapper">
+        <div id="makkahGalleryTrack" class="gallery-track">
+          <div class="gallery-slide">
+            <img src="Makkah 1.jpeg" alt="Dokumentasi Jamaah Makkah 1" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 1 • Makkah</strong>
+              <span>Kebersamaan jamaah di area Masjidil Haram.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 2.jpeg" alt="Dokumentasi Jamaah Makkah 2" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 2 • Makkah</strong>
+              <span>Rangkaian ibadah umrah penuh kekhusyukan.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 3.jpeg" alt="Dokumentasi Jamaah Makkah 3" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 3 • Makkah</strong>
+              <span>Pendampingan tim An Namiroh di Tanah Suci.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 4.jpeg" alt="Dokumentasi Jamaah Makkah 4" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 4 • Makkah</strong>
+              <span>Suasana ibadah bersama rombongan jamaah.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 5.jpeg" alt="Dokumentasi Jamaah Makkah 5" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 5 • Makkah</strong>
+              <span>Silaturahmi dan kebersamaan jamaah.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 6.jpeg" alt="Dokumentasi Jamaah Makkah 6" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 6 • Makkah</strong>
+              <span>Jejak langkah ibadah di Tanah Suci.</span>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="Makkah 7.JPEG.jpg" alt="Rombongan jamaah di pelataran Masjidil Haram dengan latar Ka'bah dan Menara Jam" onerror="this.style.display='none'" />
+            <div class="gallery-caption">
+              <strong>Slide 7 • Masjidil Haram</strong>
+              <span>Foto bersama jamaah di pelataran Masjidil Haram, Makkah.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-controls">
+          <button type="button" class="slide-btn" onclick="geserGaleri(-1)">&#8592; Prev</button>
+          <button type="button" class="slide-btn" onclick="geserGaleri(1)">Next &#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Terpisah 2: Sertifikat & Legalitas Resmi -->
+    <section class="section">
+      <h2>Sertifikat &amp; Legalitas Resmi</h2>
+      <p class="meta">Dokumen legalitas dan sertifikat resmi An Namiroh Travelindo.</p>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <img src="sertifikat-akreditasi.jpg" alt="Sertifikat Akreditasi A" onerror="this.style.display='none'" />
+          <h3>Sertifikat Akreditasi A</h3>
+          <p>Standar layanan dan penyelenggaraan perjalanan terakreditasi.</p>
+        </div>
+
+        <div class="cert-card">
+          <img src="izin-ppiu.jpg" alt="Surat Izin PPIU No. 949/2019" onerror="this.style.display='none'" />
+          <h3>Izin PPIU No. 949/2019</h3>
+          <p>Penyelenggara Perjalanan Ibadah Umrah resmi terdaftar.</p>
+        </div>
+
+        <div class="cert-card">
+          <img src="izin-pihk.jpg" alt="Surat Izin PIHK No. 151/2021" onerror="this.style.display='none'" />
+          <h3>Izin PIHK No. 151/2021</h3>
+          <p>Penyelenggara Ibadah Haji Khusus resmi terdaftar.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Kontak Admin & Media Sosial -->
     <section class="section">
       <h2>Informasi, Booking &amp; Media Sosial</h2>
@@ -474,5 +670,13 @@
       &copy; 2026 An Namiroh Travelindo — Panggungrejo, Pasuruan.
     </footer>
   </div>
+
+  <script>
+    function geserGaleri(arah) {
+      const track = document.getElementById("makkahGalleryTrack");
+      if (!track) return;
+      track.scrollBy({ left: arah * 300, behavior: "smooth" });
+    }
+  </script>
 </body>
 </html>
